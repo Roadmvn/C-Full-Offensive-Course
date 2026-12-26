@@ -69,5 +69,5 @@ Direct Kernel Object Manipulation : process hiding, driver hiding
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../04-Callbacks/Cours.md)
+- [Module suivant](../06-SSDT-Hooking/Cours.md)

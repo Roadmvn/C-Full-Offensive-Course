@@ -69,5 +69,5 @@ Mécanisme d'auto-destruction : nettoyage traces, suppression sécurisée
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../19-Persistence-Agent/Cours.md)
+- [Module suivant](../../09-Kernel/01-Driver-Basics/Cours.md)

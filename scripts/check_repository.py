@@ -117,14 +117,21 @@ def check_links(root: Path) -> bool:
             "the immutable snapshot remains unchanged"
         )
 
-    if new_records:
-        print("New broken links:")
-        for record in new_records:
-            print(record)
+    # The frozen inventory is history. All previously broken paths now resolve.
+    regressions = sorted(set(current).intersection(baseline))
+    for title, records in (
+        ("New broken links", new_records),
+        ("Previously repaired links that broke again", regressions),
+    ):
+        if records:
+            print(f"{title}:")
+            for record in records:
+                print(record)
+
+    if current:
         return False
 
-    legacy_count = len(set(current).intersection(baseline))
-    print(f"No new broken links; {legacy_count} legacy records remain")
+    print("All local Markdown paths resolve")
     return True
 
 
@@ -181,7 +188,7 @@ def main() -> None:
     parser.add_argument(
         "--check-links",
         action="store_true",
-        help="fail only for failures absent from the baseline",
+        help="fail on any broken local Markdown path, including a regression",
     )
     parser.add_argument(
         "--check-locales",

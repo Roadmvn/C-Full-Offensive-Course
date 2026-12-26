@@ -625,5 +625,5 @@ Si Gatekeeper DÉSACTIVÉ :
 ---
 
 **Navigation**
-- [Module précédent](../M08_sip/)
-- [Module suivant](../M10_endpoint_security/)
+- [Module précédent](../02-SIP/Cours.md)
+- [Module suivant](../04-Endpoint-Security/Cours.md)

@@ -713,5 +713,5 @@ objdump -T library.so
 ---
 
 **Navigation**
-- [Module précédent](../L04_proc_filesystem/)
-- [Module suivant](../L06_networking_linux/)
+- [Module précédent](../04-Proc-Filesystem/Cours.md)
+- [Module suivant](../06-Networking-Linux/Cours.md)

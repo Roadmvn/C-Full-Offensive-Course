@@ -69,5 +69,5 @@ Techniques anti-debugging Linux : ptrace detection, /proc checks
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../02-Syscall-Hooking-User/Cours.md)
+- [Module suivant](../04-Sandbox-Linux/Cours.md)

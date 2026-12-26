@@ -572,5 +572,5 @@ Voir [exercice.md](exercice.md)
 ---
 
 **Navigation**
-- [Module précédent](../M03_dylib_basics/)
-- [Module suivant](../M05_codesigning/)
+- [Module précédent](../03-Dylib-Loading/Cours.md)
+- [Module suivant](../05-Code-Signing/Cours.md)

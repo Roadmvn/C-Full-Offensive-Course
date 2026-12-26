@@ -69,5 +69,5 @@ Création de backdoor PAM : authentication bypass, credential logging
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../04-Sandbox-Linux/Cours.md)
+- [Module suivant](../06-Shellcode-Linux/Cours.md)

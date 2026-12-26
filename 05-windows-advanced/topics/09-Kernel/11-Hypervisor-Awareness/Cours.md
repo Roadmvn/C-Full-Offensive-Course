@@ -69,5 +69,5 @@ Détection et interaction avec hyperviseurs : VT-x, VM escapes basics
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../10-Kernel-Rootkit-Basics/Cours.md)
+- [Module suivant](../12-PatchGuard-Basics/Cours.md)

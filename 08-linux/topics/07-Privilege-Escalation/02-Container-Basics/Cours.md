@@ -69,5 +69,5 @@ Fondamentaux des containers : namespaces, cgroups, architecture
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../01-ROP-Basics/Cours.md)
+- [Module suivant](../03-Docker-Exploitation/Cours.md)

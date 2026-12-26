@@ -69,5 +69,5 @@ Introduction aux Loadable Kernel Modules : structure, compilation, chargement
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../../07-Privilege-Escalation/07-Cgroup-Escape/Cours.md)
+- [Module suivant](../02-Syscall-Table-Hook/Cours.md)

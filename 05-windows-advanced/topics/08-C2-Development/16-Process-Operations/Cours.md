@@ -69,5 +69,5 @@ Gestion des processus : spawn, kill, injection, listing détaillé
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../15-File-Operations/Cours.md)
+- [Module suivant](../17-Screenshot/Cours.md)

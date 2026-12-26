@@ -69,5 +69,5 @@ Enregistrement des frappes : SetWindowsHookEx, raw input, GetAsyncKeyState
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../17-Screenshot/Cours.md)
+- [Module suivant](../19-Persistence-Agent/Cours.md)

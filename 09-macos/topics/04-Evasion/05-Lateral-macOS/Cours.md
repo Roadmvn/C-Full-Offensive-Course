@@ -69,5 +69,5 @@ Mouvement latéral macOS : SSH, Apple Remote Desktop
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../04-Fileless-macOS/Cours.md)
+- [Module suivant](../../06-Privilege-Escalation/01-ROP-ARM64/Cours.md)

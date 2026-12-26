@@ -69,5 +69,5 @@ Modèle de sécurité Windows : ACL, DACL, SACL, tokens, privilèges
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../07-Object-Manager/Cours.md)
+- [Module suivant](../09-ETW-Basics/Cours.md)

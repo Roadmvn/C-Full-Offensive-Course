@@ -69,5 +69,5 @@ Keylogger Linux : /dev/input, X11 events, evdev
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../07-Screenshot-Linux/Cours.md)
+- [Module suivant](../09-Credential-Linux/Cours.md)

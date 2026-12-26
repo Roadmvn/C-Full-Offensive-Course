@@ -69,5 +69,5 @@ Masquage de fichiers depuis le kernel : VFS hooks, getdents
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../03-Proc-Hiding-Kernel/Cours.md)
+- [Module suivant](../05-Network-Hiding/Cours.md)

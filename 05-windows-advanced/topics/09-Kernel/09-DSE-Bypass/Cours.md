@@ -69,5 +69,5 @@ Contournement du Driver Signature Enforcement : techniques et limitations
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../08-BYOVD/Cours.md)
+- [Module suivant](../10-Kernel-Rootkit-Basics/Cours.md)

@@ -69,5 +69,5 @@ Fondamentaux des rootkits kernel : hiding, persistence, communication
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../09-DSE-Bypass/Cours.md)
+- [Module suivant](../11-Hypervisor-Awareness/Cours.md)

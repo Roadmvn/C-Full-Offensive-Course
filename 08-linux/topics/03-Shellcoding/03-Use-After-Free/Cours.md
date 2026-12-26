@@ -69,5 +69,5 @@ Exploitation Use-After-Free : heap spray, type confusion
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../02-Format-String-Linux/Cours.md)
+- [Module suivant](../04-Race-Conditions/Cours.md)

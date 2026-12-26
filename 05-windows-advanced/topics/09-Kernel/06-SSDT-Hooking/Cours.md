@@ -69,5 +69,5 @@ Hooking de la System Service Descriptor Table : technique legacy
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../05-DKOM/Cours.md)
+- [Module suivant](../07-Minifilter/Cours.md)

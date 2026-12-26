@@ -69,5 +69,5 @@ Capture d'écran Linux : X11, Wayland, framebuffer
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../06-File-Operations/Cours.md)
+- [Module suivant](../08-Keylogger-Linux/Cours.md)

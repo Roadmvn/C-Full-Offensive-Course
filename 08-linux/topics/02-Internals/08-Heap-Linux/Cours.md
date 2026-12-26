@@ -69,5 +69,5 @@ Exploitation heap Linux : glibc malloc, tcache, fastbin
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../07-ROP-Linux/Cours.md)
+- [Module suivant](../../03-Shellcoding/01-Stack-Overflow-Linux/Cours.md)

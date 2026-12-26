@@ -74,4 +74,4 @@ binwalk bios.bin
 
 ---
 
-**Module suivant** : [A15 - Dependency Confusion](../../PHASE_A04_SUPPLY_CHAIN/A15_dependency_confusion/)
+**Module suivant** : [A15 - Dependency Confusion](../../04-Supply-Chain/01-Dependency-Confusion/Cours.md)

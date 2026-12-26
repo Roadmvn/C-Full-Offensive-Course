@@ -69,5 +69,5 @@ Return-Oriented Programming sous Linux : gadgets, chains, ASLR bypass
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../06-Shellcode-Linux/Cours.md)
+- [Module suivant](../08-Heap-Linux/Cours.md)

@@ -740,5 +740,5 @@ Théoriquement, certaines approches pourraient limiter la détection :
 ---
 
 **Navigation**
-- [Module précédent](../M09_macos_security_model/)
-- [Module suivant](../M11_kext_basics/)
+- [Module précédent](../03-Gatekeeper/Cours.md)
+- [Module suivant](../05-KEXT-Basics/Cours.md)

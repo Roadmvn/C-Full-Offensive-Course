@@ -69,5 +69,5 @@ Hooking de la table des syscalls : ftrace, kprobe, direct patching
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../01-LKM-Basics/Cours.md)
+- [Module suivant](../03-Proc-Hiding-Kernel/Cours.md)

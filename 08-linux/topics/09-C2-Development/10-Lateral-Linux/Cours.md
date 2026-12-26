@@ -69,5 +69,5 @@ Mouvement latéral Linux : SSH, exploitation services
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../09-Credential-Linux/Cours.md)
+- [Retour au sommaire de la section 08](../../../README.md)

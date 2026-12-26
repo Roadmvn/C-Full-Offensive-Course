@@ -14,7 +14,9 @@
 
 ---
 
-## Objectifs Pédagogiques {#objectifs}
+<a name="objectifs"></a>
+
+## Objectifs Pédagogiques
 
 À la fin de ce module, vous serez capable de :
 
@@ -35,7 +37,9 @@
 
 ---
 
-## Introduction : Pourquoi l'Anti-Debug ? {#introduction}
+<a name="introduction"></a>
+
+## Introduction : Pourquoi l'Anti-Debug ?
 
 ### Contexte Red Team
 
@@ -83,7 +87,9 @@ L'anti-debug n'est pas uniquement pour les malwares :
 
 ---
 
-## Comprendre les Débogueurs {#comprendre-debuggers}
+<a name="comprendre-debuggers"></a>
+
+## Comprendre les Débogueurs
 
 ### Qu'est-ce qu'un Débogueur ?
 
@@ -144,7 +150,9 @@ Notre but : détecter ces modifications !
 
 ---
 
-## Techniques de Détection {#techniques-detection}
+<a name="techniques-detection"></a>
+
+## Techniques de Détection
 
 ### Vue d'Ensemble
 
@@ -940,7 +948,9 @@ int main() {
 
 ---
 
-## Implémentation Complète {#implementation}
+<a name="implementation"></a>
+
+## Implémentation Complète
 
 ### Framework Anti-Debug Complet
 
@@ -1149,7 +1159,9 @@ i686-w64-mingw32-gcc anti_debug.c -o anti_debug_x86.exe -lntdll
 
 ---
 
-## Anti-Anti-Debug : Contourner les Détections {#anti-anti-debug}
+<a name="anti-anti-debug"></a>
+
+## Anti-Anti-Debug : Contourner les Détections
 
 ### Perspective Défensive
 
@@ -1249,7 +1261,9 @@ detected:
 
 ---
 
-## Détection et OPSEC {#detection-opsec}
+<a name="detection-opsec"></a>
+
+## Détection et OPSEC
 
 ### Risques de Détection
 
@@ -1355,7 +1369,9 @@ BOOL check_natural_timing() {
 
 ---
 
-## Checklist de Développement {#checklist}
+<a name="checklist"></a>
+
+## Checklist de Développement
 
 ### Avant d'Implémenter
 
@@ -1382,7 +1398,9 @@ BOOL check_natural_timing() {
 
 ---
 
-## Exercices Pratiques {#exercices}
+<a name="exercices"></a>
+
+## Exercices Pratiques
 
 ### Exercice 1 : Détection Simple
 
@@ -1433,7 +1451,7 @@ Créez un framework qui :
 
 ---
 
-## Ressources {#ressources}
+## Ressources
 
 ### Documentation Officielle
 

@@ -69,5 +69,5 @@ Client HTTP macOS : NSURLSession en C, CFNetwork
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../../02-Internals/06-AMFI/Cours.md)
+- [Module suivant](../02-Beacon-macOS/Cours.md)

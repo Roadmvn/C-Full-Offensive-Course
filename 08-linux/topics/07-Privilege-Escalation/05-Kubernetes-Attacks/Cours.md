@@ -69,5 +69,5 @@ Attaques Kubernetes : service account abuse, secrets, lateral movement
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../04-Kubernetes-Basics/Cours.md)
+- [Module suivant](../06-Namespace-Escape/Cours.md)

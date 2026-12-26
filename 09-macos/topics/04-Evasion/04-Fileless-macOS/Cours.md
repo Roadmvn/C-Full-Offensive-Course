@@ -69,5 +69,5 @@ Exécution fileless macOS : memory-only, dylib loading
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../03-Process-Injection-macOS/Cours.md)
+- [Module suivant](../05-Lateral-macOS/Cours.md)

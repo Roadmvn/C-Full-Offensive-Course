@@ -69,5 +69,5 @@ Architecture de Windows Defender : AMSI, moteur scan, callbacks kernel
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../11-Exception-Handling/Cours.md)
+- [Retour au sommaire de la section 04](../../../README.md)

@@ -69,5 +69,5 @@ Injection de processus macOS : task_for_pid, thread injection
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../02-Anti-Debug-macOS/Cours.md)
+- [Module suivant](../04-Fileless-macOS/Cours.md)

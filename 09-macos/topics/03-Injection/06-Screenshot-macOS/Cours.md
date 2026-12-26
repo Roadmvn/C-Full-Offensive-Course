@@ -69,5 +69,5 @@ Capture d'écran macOS : CGDisplayCreateImage, permissions
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../05-Keychain-Access/Cours.md)
+- [Module suivant](../07-Keylogger-macOS/Cours.md)

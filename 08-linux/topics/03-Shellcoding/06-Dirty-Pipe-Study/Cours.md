@@ -69,5 +69,5 @@ Avant de commencer ce module, assurez-vous de maîtriser :
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../05-Kernel-Exploits-Basics/Cours.md)
+- [Module suivant](../../07-Privilege-Escalation/01-ROP-Basics/Cours.md)

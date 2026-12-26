@@ -69,5 +69,5 @@ Exploitation format string Linux : lecture/écriture mémoire, GOT overwrite
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../01-Stack-Overflow-Linux/Cours.md)
+- [Module suivant](../03-Use-After-Free/Cours.md)

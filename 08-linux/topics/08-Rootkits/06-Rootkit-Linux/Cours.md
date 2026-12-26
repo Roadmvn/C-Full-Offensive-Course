@@ -69,5 +69,5 @@ Développement de rootkit Linux : combinaison des techniques
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../05-Network-Hiding/Cours.md)
+- [Module suivant](../07-eBPF-Basics/Cours.md)

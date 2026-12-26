@@ -3,6 +3,7 @@ import io
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 
 from scripts.markdown_links import extract_local_links, find_broken_links
 from scripts.check_repository import (
@@ -10,6 +11,7 @@ from scripts.check_repository import (
     check_links,
     check_locales,
     compare_link_failures,
+    read_link_baseline,
     repository_markdown_paths,
 )
 
@@ -77,6 +79,17 @@ class MarkdownLinkTests(unittest.TestCase):
             ([new], [resolved]),
             compare_link_failures([new], [resolved]),
         )
+
+    def test_a_repaired_link_cannot_break_again_at_its_original_location(self):
+        repository = Path(__file__).resolve().parents[1]
+        previous_failure = read_link_baseline(repository)[0]
+        output = io.StringIO()
+        with (
+            patch("scripts.check_repository.current_broken_links", return_value=[previous_failure]),
+            redirect_stdout(output),
+        ):
+            self.assertFalse(check_links(repository))
+        self.assertIn(previous_failure, output.getvalue())
 
     def test_link_baseline_cannot_be_extended_with_a_new_failure(self):
         record = "README.md:1 -> missing.md"

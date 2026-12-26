@@ -69,5 +69,5 @@ Gestion des exceptions Windows : SEH, VEH, exception dispatching
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../10-Debugging-API/Cours.md)
+- [Module suivant](../12-Windows-Defender-Internals/Cours.md)

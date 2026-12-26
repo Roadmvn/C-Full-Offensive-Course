@@ -69,5 +69,5 @@ Keylogger macOS : CGEventTap, IOKit HID
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../06-Screenshot-macOS/Cours.md)
+- [Module suivant](../08-Evasion-macOS/Cours.md)

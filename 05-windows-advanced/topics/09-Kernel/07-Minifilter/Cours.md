@@ -69,5 +69,5 @@ Développement de minifilter : file system filtering, callback registration
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../06-SSDT-Hooking/Cours.md)
+- [Module suivant](../08-BYOVD/Cours.md)

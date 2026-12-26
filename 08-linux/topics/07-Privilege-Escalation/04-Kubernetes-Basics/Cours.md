@@ -69,5 +69,5 @@ Introduction à Kubernetes : pods, services, RBAC
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../03-Docker-Exploitation/Cours.md)
+- [Module suivant](../05-Kubernetes-Attacks/Cours.md)

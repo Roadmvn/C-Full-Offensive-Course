@@ -753,5 +753,5 @@ system("cat /proc/1/cmdline > /tmp/out2");
 ---
 
 **Navigation**
-- [Module précédent](../L03_ptrace/)
-- [Module suivant](../L05_shared_libraries/)
+- [Module précédent](../03-Ptrace/Cours.md)
+- [Module suivant](../05-Shared-Libraries/Cours.md)

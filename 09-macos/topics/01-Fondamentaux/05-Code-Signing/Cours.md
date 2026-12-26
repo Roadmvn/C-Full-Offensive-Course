@@ -624,5 +624,5 @@ Voir [exercice.md](exercice.md)
 ---
 
 **Navigation**
-- [Module précédent](../M04_mach_ports/)
-- [Module suivant](../M06_xpc_basics/)
+- [Module précédent](../04-Mach-Ports/Cours.md)
+- [Module suivant](../06-XPC-Services/Cours.md)

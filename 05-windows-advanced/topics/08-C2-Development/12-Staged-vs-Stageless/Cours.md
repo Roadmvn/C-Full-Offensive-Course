@@ -69,5 +69,5 @@ Différences et implémentation : stager, stage, avantages/inconvénients
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../11-Jitter-Sleep/Cours.md)
+- [Module suivant](../13-Command-Dispatcher/Cours.md)

@@ -69,5 +69,5 @@ Mécanismes de persistance pour agent : registry, scheduled tasks, services
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../18-Keylogger/Cours.md)
+- [Module suivant](../20-Kill-Switch/Cours.md)

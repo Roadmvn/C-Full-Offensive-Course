@@ -69,5 +69,5 @@ Comprendre PatchGuard/KPP : fonctionnement, détection, limitations
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../11-Hypervisor-Awareness/Cours.md)
+- [Retour au sommaire de la section 05](../../../README.md)

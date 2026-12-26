@@ -747,4 +747,4 @@ Avant de passer au module suivant, vérifie que tu peux :
 - [x] Analyser un SMI handler avec IDA Pro / Ghidra
 - [x] Expliquer la persistance Ring -2 (SMM rootkit)
 
-**Module suivant** : [A11 - Side Channel Intro](../../PHASE_A03_HARDWARE/A11_side_channel_intro/)
+**Module suivant** : [A11 - Side Channel Intro](../../03-Hardware/01-Side-Channel-Intro/Cours.md)

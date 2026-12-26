@@ -449,4 +449,4 @@ Voir [exercice.md](exercice.md)
 
 ---
 
-**Prochaine étape :** [Module 25 : Shellcode x64](../25_shellcode_basics/)
+**Prochaine étape :** [Module 25 : Shellcode x64](../../../05-windows-advanced/topics/03-Shellcoding/01-Shellcode-Basics/Cours.md)

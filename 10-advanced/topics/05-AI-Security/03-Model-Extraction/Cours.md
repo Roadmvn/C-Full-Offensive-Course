@@ -69,5 +69,5 @@ Extraction de modèles : queries, distillation, protection
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../02-Prompt-Injection/Cours.md)
+- [Module suivant](../04-AI-Red-Team-Prep/Cours.md)

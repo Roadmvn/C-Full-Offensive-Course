@@ -744,5 +744,5 @@ log stream --predicate 'eventMessage contains "kext"' --level debug
 ---
 
 **Navigation**
-- [Module précédent](../M10_endpoint_security/)
-- [Module suivant](../M12_amfi/)
+- [Module précédent](../04-Endpoint-Security/Cours.md)
+- [Module suivant](../06-AMFI/Cours.md)

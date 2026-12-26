@@ -69,5 +69,5 @@ Développement de shellcode Linux : syscalls, position-independent code
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../05-PAM-Backdoor/Cours.md)
+- [Module suivant](../07-ROP-Linux/Cours.md)

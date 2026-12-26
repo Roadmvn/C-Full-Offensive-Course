@@ -696,5 +696,5 @@ strings core.<PID>
 ---
 
 **Navigation**
-- [Module précédent : L07 File Permissions](../L07_file_permissions/)
-- [Module suivant : L09 Process Injection](../../PHASE_L02_LINUX_INTERNALS/L09_process_injection_linux/)
+- [Module précédent : L07 File Permissions](../07-Permissions-Capabilities/Cours.md)
+- [Module suivant : L09 Process Injection](../../02-Internals/01-Process-Injection/Cours.md)

@@ -69,5 +69,5 @@ Extraction credentials Linux : /etc/shadow, SSH keys, browser
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../08-Keylogger-Linux/Cours.md)
+- [Module suivant](../10-Lateral-Linux/Cours.md)

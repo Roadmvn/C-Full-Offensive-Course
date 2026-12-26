@@ -853,4 +853,4 @@ Voir `exercice.md` pour les défis pratiques.
 
 **Navigation**
 - [Retour au sommaire HYPERVISOR](../)
-- [Module suivant : UEFI Basics](../../PHASE_A02_FIRMWARE/A06_uefi_basics/)
+- [Module suivant : UEFI Basics](../../02-Firmware/01-UEFI-Basics/Cours.md)

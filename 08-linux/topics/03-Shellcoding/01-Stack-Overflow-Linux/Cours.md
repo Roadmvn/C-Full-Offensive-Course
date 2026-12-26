@@ -69,5 +69,5 @@ Exploitation stack overflow Linux : NX bypass, ASLR, stack canaries
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../../02-Internals/08-Heap-Linux/Cours.md)
+- [Module suivant](../02-Format-String-Linux/Cours.md)

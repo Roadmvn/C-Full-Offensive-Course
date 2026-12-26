@@ -69,5 +69,5 @@ Injection de dylib : DYLD_INSERT_LIBRARIES, task_for_pid
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../03-Persistence-macOS/Cours.md)
+- [Module suivant](../05-Keychain-Access/Cours.md)

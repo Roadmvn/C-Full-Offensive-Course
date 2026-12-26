@@ -774,9 +774,9 @@ openat(dirfd, "file", O_WRONLY);  // Pas de race
 
 ## ➡️ Prochaine étape
 
-Maintenant que tu comprends les race conditions, tu vas apprendre à créer des [Reverse Shells](../28_reverse_shell/) pour prendre le contrôle à distance d'un système compromis.
+Maintenant que tu comprends les race conditions, tu vas apprendre à créer des [Reverse Shells](../../../../05-windows-advanced/topics/08-C2-Development/00-Reverse-Shell/Cours.md) pour prendre le contrôle à distance d'un système compromis.
 
 ---
 
-**Exercices** : Voir [exercice.txt](exercice.txt)
+**Exercices** : Voir [exercice.md](exercice.md)
 **Code exemple** : Voir [example.c](example.c)

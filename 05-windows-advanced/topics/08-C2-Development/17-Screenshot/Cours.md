@@ -69,5 +69,5 @@ Capture d'écran : GDI, DirectX, compression, exfiltration
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../16-Process-Operations/Cours.md)
+- [Module suivant](../18-Keylogger/Cours.md)

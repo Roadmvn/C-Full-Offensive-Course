@@ -69,5 +69,5 @@ Détection de sandbox macOS : profiles, escape techniques
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../../03-Injection/09-Shellcode-ARM64/Cours.md)
+- [Module suivant](../02-Anti-Debug-macOS/Cours.md)

@@ -69,5 +69,5 @@ Capture de la sortie des commandes : pipes, redirection, buffering
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../13-Command-Dispatcher/Cours.md)
+- [Module suivant](../15-File-Operations/Cours.md)

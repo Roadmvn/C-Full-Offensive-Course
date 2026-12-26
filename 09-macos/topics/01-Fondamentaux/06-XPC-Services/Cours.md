@@ -677,5 +677,5 @@ Voir [exercice.md](exercice.md)
 ---
 
 **Navigation**
-- [Module précédent](../M05_codesigning/)
-- [Module suivant](../../PHASE_M02_MACOS_INTERNALS/M07_tcc/)
+- [Module précédent](../05-Code-Signing/Cours.md)
+- [Module suivant](../../02-Internals/01-TCC/Cours.md)

@@ -429,7 +429,7 @@ Extrait un payload caché dans un fichier après un marker `0xDEADBEEF`.
 
 ## Prochaine étape
 
-**Module suivant →** [15 - Preprocessor](../15_preprocessor/)
+**Module suivant →** [Préprocesseur](../03-Preprocesseur/Cours.md)
 
 ---
 

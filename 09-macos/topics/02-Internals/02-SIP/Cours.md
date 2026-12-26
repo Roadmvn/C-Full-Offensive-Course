@@ -552,5 +552,5 @@ kernel: AMFI: denying load of /System/test (SIP protected)
 ---
 
 **Navigation**
-- [Module précédent](../M07_tcc/)
-- [Module suivant](../M09_gatekeeper/)
+- [Module précédent](../01-TCC/Cours.md)
+- [Module suivant](../03-Gatekeeper/Cours.md)

@@ -69,5 +69,5 @@ Préparation Red Team IA : méthodologie, outils, rapports
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../03-Model-Extraction/Cours.md)
+- [Retour au sommaire de la section 10](../../../README.md)

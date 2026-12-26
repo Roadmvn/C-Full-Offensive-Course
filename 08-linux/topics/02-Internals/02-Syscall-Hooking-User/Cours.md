@@ -603,5 +603,5 @@ HOOKING USERLAND :
 ---
 
 **Navigation**
-- [Module précédent : L09 Process Injection](../L09_process_injection_linux/)
-- [Module suivant : L11 Anti-Debug Linux](../L11_anti_debug_linux/)
+- [Module précédent : L09 Process Injection](../01-Process-Injection/Cours.md)
+- [Module suivant : L11 Anti-Debug Linux](../03-Anti-Debug/Cours.md)

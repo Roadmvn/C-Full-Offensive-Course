@@ -69,5 +69,5 @@ Avant de commencer ce module, assurez-vous de maîtriser :
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../06-Namespace-Escape/Cours.md)
+- [Module suivant](../../08-Rootkits/01-LKM-Basics/Cours.md)

@@ -634,5 +634,5 @@ gdb -p <PID>
 ---
 
 **Navigation**
-- [Module précédent : L08 Memory Linux](../../PHASE_L01_LINUX_BASICS/L08_memory_linux/)
-- [Module suivant : L10 Syscall Hooking User](../L10_syscall_hooking_user/)
+- [Module précédent : L08 Memory Linux](../../01-Fondamentaux/08-Memory-Linux/Cours.md)
+- [Module suivant : L10 Syscall Hooking User](../02-Syscall-Hooking-User/Cours.md)

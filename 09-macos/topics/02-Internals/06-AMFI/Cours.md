@@ -560,5 +560,5 @@ find /Applications -type f -mtime -1 -exec codesign -v {} \; 2>&1 | grep -i inva
 ---
 
 **Navigation**
-- [Module précédent](../M11_kext_basics/)
-- [Module suivant](../M13_http_client_macos/)
+- [Module précédent](../05-KEXT-Basics/Cours.md)
+- [Module suivant](../../03-Injection/01-HTTP-Client-macOS/Cours.md)

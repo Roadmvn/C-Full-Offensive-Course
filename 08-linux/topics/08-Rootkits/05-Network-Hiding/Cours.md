@@ -69,5 +69,5 @@ Masquage de connexions réseau : netfilter hooks, /proc/net
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../04-File-Hiding-Kernel/Cours.md)
+- [Module suivant](../06-Rootkit-Linux/Cours.md)

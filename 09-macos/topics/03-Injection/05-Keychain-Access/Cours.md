@@ -69,5 +69,5 @@ Accès au Keychain : extraction credentials, SecItemCopyMatching
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../04-Dylib-Injection/Cours.md)
+- [Module suivant](../06-Screenshot-macOS/Cours.md)

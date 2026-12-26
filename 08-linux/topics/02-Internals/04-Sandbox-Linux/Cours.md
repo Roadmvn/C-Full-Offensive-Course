@@ -69,5 +69,5 @@ Détection et évasion de sandbox Linux : containers, seccomp
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../03-Anti-Debug/Cours.md)
+- [Module suivant](../05-PAM-Backdoor/Cours.md)

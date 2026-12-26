@@ -69,5 +69,5 @@ Avant de commencer ce module, assurez-vous de maîtriser :
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../05-Kubernetes-Attacks/Cours.md)
+- [Module suivant](../07-Cgroup-Escape/Cours.md)

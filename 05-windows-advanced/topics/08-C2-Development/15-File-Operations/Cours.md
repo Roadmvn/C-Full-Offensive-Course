@@ -69,5 +69,5 @@ Opérations fichiers pour agent : upload, download, listing, recherche
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../14-Output-Capture/Cours.md)
+- [Module suivant](../16-Process-Operations/Cours.md)

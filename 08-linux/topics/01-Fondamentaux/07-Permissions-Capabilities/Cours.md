@@ -515,5 +515,5 @@ Permissions Linux : SUID/SGID, capabilities, exploitation
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../06-Networking-Linux/Cours.md)
+- [Module suivant](../08-Memory-Linux/Cours.md)

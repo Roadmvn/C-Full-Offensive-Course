@@ -69,5 +69,5 @@ Bring Your Own Vulnerable Driver : exploitation de drivers signés vulnérables
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../07-Minifilter/Cours.md)
+- [Module suivant](../09-DSE-Bypass/Cours.md)

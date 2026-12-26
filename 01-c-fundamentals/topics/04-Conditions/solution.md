@@ -3,7 +3,7 @@
 ## Table des matières
 
 1. [Exercice 1 : Vrai/Faux en C](#exercice-1--vraifaux-en-c)
-2. [Exercice 2 : If/else if/else](#exercice-2--ifelseifelse)
+2. [Exercice 2 : If/else if/else](#exercice-2--ifelse-ifelse)
 3. [Exercice 3 : Switch basique](#exercice-3--switch-basique)
 4. [Exercice 4 : Fall-through intentionnel](#exercice-4--fall-through-intentionnel)
 5. [Exercice 5 : Boucle for - Compteurs](#exercice-5--boucle-for---compteurs)

@@ -69,5 +69,5 @@ Event Tracing for Windows : providers, consumers, sessions de trace
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../08-Security-Model/Cours.md)
+- [Module suivant](../10-Debugging-API/Cours.md)

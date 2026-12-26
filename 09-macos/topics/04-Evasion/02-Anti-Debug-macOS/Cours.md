@@ -69,5 +69,5 @@ Anti-debugging macOS : ptrace, sysctl, code signing
 ---
 
 **Navigation**
-- [Module précédent](../XX_module_precedent/)
-- [Module suivant](../XX_module_suivant/)
+- [Module précédent](../01-Sandbox-Detection/Cours.md)
+- [Module suivant](../03-Process-Injection-macOS/Cours.md)
