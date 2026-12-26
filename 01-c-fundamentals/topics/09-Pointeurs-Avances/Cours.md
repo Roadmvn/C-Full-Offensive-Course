@@ -674,7 +674,7 @@ Voir [exercice.md](exercice.md) pour les exercices pratiques.
 
 ## 11. Prochaine étape
 
-Le module suivant abordera les **structures** :
+Le module suivant abordera les **[structures](../10-Structs-Unions-Enums/Cours.md)** :
 - Définition de structures
 - Pointeurs vers structures
 - Structures imbriquées

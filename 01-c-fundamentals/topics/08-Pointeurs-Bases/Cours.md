@@ -480,7 +480,7 @@ Dans un buffer simulant du code, trouve `0x75` (JNE) et remplace par `0xEB` (JMP
 
 ## Prochaine étape
 
-**Module suivant →** [10 - Pointeurs Avancés (malloc, pointeurs de pointeurs)](../10_pointers_advanced/)
+**Module suivant →** [10 - Pointeurs Avancés (malloc, pointeurs de pointeurs)](../09-Pointeurs-Avances/Cours.md)
 
 ---
 

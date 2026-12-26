@@ -2,17 +2,22 @@
 
 # C Offensive Security Journey
 
-Un parcours gratuit et progressif pour apprendre le C système appliqué à la recherche en sécurité, depuis les prérequis informatiques jusqu'aux laboratoires Windows, Linux et macOS.
+## Apprendre le C en partant de zéro
 
-> État du contenu : 216 unités inventoriées. Leur maturité est auditée publiquement ; une unité incomplète reste accessible mais porte le statut `Draft`.
+Vous pouvez écrire votre première ligne de C dès aujourd’hui. Les premiers programmes s’exécutent localement sous Windows, Linux ou macOS.
 
-[Bien démarrer](start-here.md) · [Choisir un parcours](paths.md) · [Sécurité du labo](safety/lab-safety.md)
+| Étape | Ce que vous allez faire | Comment savoir si c’est réussi |
+|---|---|---|
+| **[1. Premier programme](start-here.md)** | Créer un fichier, le compiler, corriger une erreur | Votre propre message apparaît sur deux lignes. |
+| [2. Billetterie de cinéma](practice.md) | Manipuler des variables, une condition, une boucle et une fonction | Deux places coûtent 16 €, trois places coûtent 18 €. |
+| [3. Trois exercices](exercises.md) | Écrire une calculatrice, résoudre FizzBuzz et inverser une chaîne | Les trois comparaisons concordent, y compris les cas limites. |
+| [4. Auto-évaluation](../01-c-fundamentals/CHECKPOINT.md) | Modifier la règle de prix sans aide | Votre programme passe les nouveaux cas. |
 
-[Méthodologie](../docs/LEARNING_METHODOLOGY.md) · [Parcours historique](../00-prerequisites/README.md) · [English](../en/README.md)
+Les [notions sur la machine](../00-prerequisites/README.md) peuvent se lire en parallèle. Les six leçons du [module de départ](../01-c-fundamentals/README.md) partagent le même code en français et en anglais. L’[inventaire](../content/curriculum.json) recense séparément 216 sujets, actuellement classés `Draft`.
+
+[Choisir un parcours](paths.md) · [Sécurité du labo](safety/lab-safety.md) · [Méthodologie](../docs/LEARNING_METHODOLOGY.md)
 
 > Utilisation éducative et recherche autorisée uniquement. Exécutez les laboratoires de sécurité seulement sur des systèmes qui vous appartiennent ou pour lesquels vous avez une autorisation explicite, dans un environnement isolé.
-
-Le code C et les artefacts de laboratoire restent partagés dans les dossiers historiques : ils ne sont jamais dupliqués entre les langues. Le contenu avancé reste visible lorsqu'il est `Draft`, avec ce statut affiché clairement.
 
 ## Quatre parcours
 
@@ -27,7 +32,8 @@ Le code C et les artefacts de laboratoire restent partagés dans les dossiers hi
 
 ---
 
-## Feuille de route historique et aspirationnelle : C Maldev Journey
+<details>
+<summary>Feuille de route historique et plan du dépôt</summary>
 
 > Cette section conserve un objectif historique et aspirationnel : progresser de `printf()` vers un beacon C2 fonctionnel au moyen d'un tronc commun proposé sur 12 semaines. C'est un cap pédagogique, pas un résultat garanti ; des unités sont encore `Draft`, et leur statut audité décrit leur maturité réelle.
 
@@ -92,46 +98,6 @@ Ce parcours historique part d'une personne sans connaissance préalable et vise 
        Comprendre     Compiler       Shellcode        Callback      BEACON
        la machine     ton 1er        runner           HTTP          COMPLET
                       programme      local            simple
-```
-
-## Quick Start
-
-### 1. Clone le repo
-```bash
-git clone https://github.com/Roadmvn/C-Full-Offensive-Course.git
-cd C-Full-Offensive-Course
-```
-
-### 2. Installe Visual Studio Build Tools
-- Telecharge [Visual Studio Build Tools](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2022)
-- Installe "Desktop development with C++"
-
-### 3. Lis les Prerequis (recommande) ou passe aux bases C
-```bash
-# Pour les debutants absolus (lecture et exercices ecrits uniquement) :
-cd 00-prerequisites
-
-# Une fois la lecture terminee, reviens a la racine du depot :
-cd ..
-```
-
-Si tu connais deja les bases informatiques, reste simplement a la racine du depot et passe a l'etape 4.
-
-### 4. Compile et pratique
-```batch
-REM Ouvre "Developer Command Prompt for VS"
-REM Depuis la racine du depot, la compilation commence dans 01-c-fundamentals
-cd 01-c-fundamentals
-cl lessons\01-hello-world.c
-01-hello-world.exe
-```
-
-Le dossier `00-prerequisites` ne contient pas de source C : il sert a la lecture et aux exercices ecrits. La compilation commence dans `01-c-fundamentals`.
-
-Sortie attendue :
-
-```text
-Hello, World!
 ```
 
 ## Structure du repo
@@ -210,22 +176,8 @@ Cycle d'apprentissage, regles d'or et validation des competences : voir **[LEARN
 | `09-macos` | 28 | Mach-O, TCC, SIP, Dylib, ARM64 |
 | `10-advanced` | 22 | Hyperviseur, Firmware, Hardware, AI Security |
 
-## Disclaimer
-
-Ce cours est a but **educatif uniquement**. Voir [LEARNING_METHODOLOGY.md](../docs/LEARNING_METHODOLOGY.md#avertissement-legal) pour les details.
+</details>
 
 ## Licence
 
 [Licence MIT](../LICENSE) · [Avertissement juridique et éthique](../DISCLAIMER.md)
-
----
-
-**Pret a commencer ?**
-
-```bash
-# Debutant absolu ? Lis d'abord les prerequis :
-cd 00-prerequisites
-
-# La compilation commence dans les bases C :
-cd ../01-c-fundamentals
-```

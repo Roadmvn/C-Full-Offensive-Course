@@ -1,26 +1,5 @@
-/*
- * ============================================================================
- * LESSON 05 : Fonctions - Creer ses propres outils
- * ============================================================================
- *
- * OBJECTIF : Organiser le code en blocs reutilisables
- * PREREQUIS : Lesson 04 (Boucles)
- * COMPILE  : cl 05-functions.c
- *
- * ============================================================================
- * ANALOGIE ENFANT 5 ANS :
- *
- * Une fonction, c'est comme une RECETTE DE CUISINE :
- *
- * Recette "faire_crepe" :
- *   - Ingredients (parametres) : farine, oeufs, lait
- *   - Instructions : melanger, chauffer, verser
- *   - Resultat (return) : une crepe !
- *
- * Une fois la recette ecrite, tu peux l'utiliser autant de fois que tu veux
- * sans reecrire toutes les etapes.
- *
- * ============================================================================
+/* FR  Reutilise additionner pour calculer 8 + 6. Affiche le resultat.
+ * EN  Reuse additionner to compute 8 + 6. Print the result.
  */
 
 #include <stdio.h>
@@ -46,7 +25,7 @@ int est_pair(int n);                        // 1 param, retourne 0 ou 1
 // FONCTION MAIN
 // ============================================================================
 
-int main()
+int main(void)
 {
     printf("=== UTILISATION DES FONCTIONS ===\n\n");
 
@@ -171,7 +150,7 @@ int additionner(int a, int b)
  */
 float calculer_moyenne(int x, int y, int z)
 {
-    float total = x + y + z;
+    float total = (float)x + (float)y + (float)z;
     return total / 3.0f;
 }
 
@@ -249,16 +228,6 @@ int est_pair(int n)
  * - Parametre : variable recue par la fonction
  * - Argument : valeur passee lors de l'appel
  * - Retour : valeur renvoyee par la fonction
- *
- * ============================================================================
- * MALDEV PREVIEW :
- *
- * En maldev, on cree des fonctions pour :
- * - xor_decrypt(data, key)    : Dechiffrer des donnees
- * - resolve_api(hash)         : Trouver une fonction Windows
- * - inject_shellcode(pid, sc) : Injecter du code
- *
- * Chaque fonction fait UNE chose bien, puis on les combine.
  *
  * ============================================================================
  */

@@ -830,3 +830,5 @@ Voir [exercice.md](exercice.md) pour pratiquer ces concepts.
 ## Solutions
 
 Voir [solution.md](solution.md) pour les solutions commentées.
+
+**Module suivant →** [Tableaux](../07-Tableaux/Cours.md)

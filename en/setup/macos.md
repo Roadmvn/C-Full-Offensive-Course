@@ -36,11 +36,10 @@ From the repository root, run:
 
 ```bash
 cd 01-c-fundamentals
-clang lessons/01-hello-world.c -o hello-world
-./hello-world
+clang -std=c11 -Wall -Wextra lessons/01-hello-world.c -o hello-world && ./hello-world
 ```
 
-The expected program output is `Hello, World!`. Return to the [first-session guide](../start-here.md) for the exercise and next steps.
+The expected program output is `Hello, World!`. Return to the [first program](../start-here.md#3-workshop) at step 3. Stay in `01-c-fundamentals`, you are already there.
 
 ## Cleanup or uninstall
 

@@ -674,7 +674,7 @@ Voir [exercice.md](exercice.md) pour les exercices pratiques.
 
 ## 10. Prochaine étape
 
-Le module suivant abordera le **préprocesseur** :
+Pour aller plus loin, consultez le cours sur le **[préprocesseur](../../../02-memory-pointers/topics/03-Preprocesseur/Cours.md)**.
 - Macros (#define)
 - Compilation conditionnelle (#ifdef)
 - Inclusion de fichiers (#include)

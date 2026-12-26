@@ -70,3 +70,10 @@ test_*
 tmp_*
 
 Rules.md
+
+# Local C practice and generated files
+/01-c-fundamentals/atelier.c
+/01-c-fundamentals/hello-world
+/01-c-fundamentals/actual.txt
+/01-c-fundamentals/*.obj
+__pycache__/

@@ -1,15 +1,11 @@
-/*
- * SOLUTION - Exercice 02 : FizzBuzz
- */
-
 #include <stdio.h>
 
-int main()
+void fizzbuzz(int limit)
 {
-    printf("=== FIZZBUZZ ===\n\n");
-
-    for (int i = 1; i <= 20; i++)
+    for (int i = 1; i <= limit; i++)
     {
+        // FR : Tester les multiples communs en premier, sinon 15 donne Fizz.
+        // EN: Check common multiples first, or 15 would print Fizz.
         if (i % 3 == 0 && i % 5 == 0)
         {
             printf("FizzBuzz\n");
@@ -27,6 +23,10 @@ int main()
             printf("%d\n", i);
         }
     }
+}
 
+int main(void)
+{
+    fizzbuzz(20);
     return 0;
 }

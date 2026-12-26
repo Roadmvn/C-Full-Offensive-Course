@@ -1,62 +1,49 @@
-# CHECKPOINT - Semaine 1
+# Auto-évaluation · Self-assessment
 
-## Gate de validation
+## Français
 
-Pour considerer cette semaine comme VALIDEE, coche toutes les cases des
-sections 1 et 2. Les questions de comprehension servent ensuite a identifier
-ce qu'il faut relire.
+### 1. Vérifier les programmes
 
-### 1. Compilation (Obligatoire)
+Utilisez les [commandes de comparaison](../fr/exercises.md). Chaque case correspond à un résultat que vous pouvez observer.
 
-Utilise les [commandes MSVC, GCC ou Clang du README](README.md#compilation-rapide).
+- [ ] Après avoir changé le texte et recompilé [mon premier programme](../fr/start-here.md), je vois mon nouveau message.
+- [ ] Ma [billetterie](../fr/practice.md) produit un ticket par place. Pour 0, 2, 3 et 4 places, les totaux sont 0, 16, 18 et 24.
+- [ ] Les [six calculs](expected/ex01-calculator.txt) concordent. Je peux expliquer pourquoi la division par zéro est écartée avant le calcul.
+- [ ] Les [vingt lignes de FizzBuzz](expected/ex02-fizzbuzz.txt) concordent. La ligne 15 contient uniquement `FizzBuzz`.
+- [ ] Les [quatre inversions](expected/ex03-string-reverse.txt) concordent. Le mot vide reste vide et la marque `'\0'` reste à sa place.
 
-- [ ] `lessons/01-hello-world.c` compile sans erreur
-- [ ] `lessons/02-variables.c` compile sans erreur
-- [ ] `lessons/03-if-else.c` compile sans erreur
-- [ ] `lessons/04-loops.c` compile sans erreur
-- [ ] `lessons/05-functions.c` compile sans erreur
+### 2. Changer une règle sans corrigé
 
-### 2. Exercices (Obligatoire)
+Dans `atelier.c`, modifiez uniquement la fonction de prix. Le plein tarif reste à 8 €. **À partir de quatre places, chaque place coûte 5 €.** Prévoyez le montant avant chaque essai. Comptez aussi les tickets imprimés.
 
-- [ ] [`exercises/ex01-calculator.c`](exercises/ex01-calculator.c) compile et gere +, -, *, / et la division par zero
-- [ ] [`exercises/ex02-fizzbuzz.c`](exercises/ex02-fizzbuzz.c) compile et affiche correctement 1-20 avec Fizz/Buzz/FizzBuzz
-- [ ] [`exercises/ex03-string-reverse.c`](exercises/ex03-string-reverse.c) compile et inverse "HELLO" en "OLLEH"
+| Places | 0 | 1 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|
+| Total en euros | 0 | 8 | 24 | 20 | 25 |
 
-### 3. Comprehension (Auto-evaluation)
+Si trois places coûtent 15 €, vérifiez le seuil. Si quatre places coûtent 32 €, vérifiez si l’égalité est incluse. Si le total est juste mais qu’un ticket manque, vérifiez la condition de la boucle. Expliquez pourquoi vous avez pu changer le prix sans modifier la boucle.
 
-- [ ] Je peux expliquer ce que fait `#include <stdio.h>`
-- [ ] Je connais la difference entre `=` et `==`
-- [ ] Je sais quand utiliser `for` vs `while`
-- [ ] Je peux creer une fonction qui retourne une valeur
+Quand ces essais réussissent, revenez aux [notions sur la mémoire](../00-prerequisites/lessons/03-memoire.md) ou choisissez [la suite du parcours](../fr/paths.md).
 
-## Livrable
+## English
 
-A la fin de cette semaine, tu dois avoir :
+### 1. Check your programs
 
-```
-Un programme "calculatrice" qui fonctionne
-= preuve que tu maitrises variables, conditions, et fonctions
-```
+Use the [comparison commands](../en/exercises.md). Each item has an observable result.
 
-## Verification
+- [ ] After editing and rebuilding [my first program](../en/start-here.md), I see my new message.
+- [ ] My [ticket office](../en/practice.md) prints one ticket per seat. For 0, 2, 3 and 4 seats the totals are 0, 16, 18 and 24.
+- [ ] All [six calculations](expected/ex01-calculator.txt) match. I can explain why the program rules out division by zero before calculating.
+- [ ] All [twenty FizzBuzz lines](expected/ex02-fizzbuzz.txt) match. Line 15 contains only `FizzBuzz`.
+- [ ] All [four reversals](expected/ex03-string-reverse.txt) match. The empty word stays empty and the `'\0'` marker stays in place.
 
-1. Compile les cinq lessons avec la boucle correspondant a ton compilateur dans
-   le [README](README.md#compilation-rapide).
-2. Compile chaque exercice apres l'avoir complete.
-3. Execute les trois exercices et compare leur comportement aux criteres de la
-   section 2.
+### 2. Change a rule without a solution
 
-Si les cinq compilations et les trois exercices sont valides, tu es pret pour
-la Semaine 2.
+In `atelier.c`, change only the price function. Keep the regular price at €8. **When buying four or more tickets, each ticket costs €5.** Predict each total before running the program. Count the printed tickets too.
 
-## En cas de blocage
+| Tickets | 0 | 1 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|
+| Total in euros | 0 | 8 | 24 | 20 | 25 |
 
-1. Relis la lesson concernee
-2. Regarde les indices dans le fichier exercice
-3. Compare avec la solution (en dernier recours)
-4. Pose ta question avec le code exact et l'erreur
+If three tickets cost €15, check the threshold. If four cost €32, check whether your condition includes equality. If the total is right but a ticket is missing, check the loop condition. Explain why you could change the price without changing the loop.
 
-## Pret pour la suite ?
-
-Si tu as coche toutes les cases obligatoires des sections 1 et 2, passe a la
-[Semaine 2 : pointeurs et memoire](../02-memory-pointers/README.md) !
+When these checks pass, review [memory basics in French](../00-prerequisites/lessons/03-memoire.md) or [choose your next path](../en/paths.md).

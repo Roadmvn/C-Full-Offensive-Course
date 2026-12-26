@@ -1,0 +1,2 @@
+# Keep the expected program output portable across Windows and WSL.
+01-c-fundamentals/expected/*.txt text eol=lf

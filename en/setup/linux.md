@@ -2,7 +2,9 @@
 
 # Linux setup: GCC or Clang
 
-Git is required to clone the course repository. Install Git, one C compiler, `make`, and `gdb`. The package commands below are grouped by distribution; run only the block that matches your system. The [official Git downloads](https://git-scm.com/downloads/) provide an alternative route if your distribution does not package Git.
+If `gcc --version` or `clang --version` already works, skip to the build. The commands below install GCC and the basic tools. Use only the block for your distribution.
+
+Git is required to clone the course repository. If you use Git, check `git --version` and see the [Git downloads](https://git-scm.com/downloads/) if needed. The ZIP archive works without Git.
 
 ## 1. Install the tools
 
@@ -10,36 +12,30 @@ Git is required to clone the course repository. Install Git, one C compiler, `ma
 
 ```bash
 sudo apt update
-sudo apt install git build-essential clang gdb
+sudo apt install build-essential
 ```
 
 **Fedora:**
 
 ```bash
-sudo dnf install git gcc clang make gdb
+sudo dnf install gcc glibc-devel
 ```
 
 **Arch Linux:**
 
 ```bash
-sudo pacman -Syu --needed git base-devel clang gdb
+sudo pacman -Syu --needed base-devel
 ```
 
 These commands change system packages and may ask for your administrator password. Do not combine commands from different distributions.
 
-## 2. Verify the tools
-
-The examples above install both GCC and Clang so that you can compare them. You need only one of them to compile the first lesson.
+## 2. Check the compiler
 
 ```bash
-git --version
 gcc --version
-clang --version
-make --version
-gdb --version
 ```
 
-Each command should print its tool name and version. If one is missing, use your distribution's package manager to confirm that its package finished installing.
+You should see the GCC version. If you already use Clang, check `clang --version` instead. One compiler is enough.
 
 ## 3. Verify the first build
 
@@ -47,19 +43,17 @@ From the repository root, compile with either GCC:
 
 ```bash
 cd 01-c-fundamentals
-gcc lessons/01-hello-world.c -o hello-world
-./hello-world
+gcc -std=c11 -Wall -Wextra lessons/01-hello-world.c -o hello-world && ./hello-world
 ```
 
 or Clang:
 
 ```bash
 cd 01-c-fundamentals
-clang lessons/01-hello-world.c -o hello-world
-./hello-world
+clang -std=c11 -Wall -Wextra lessons/01-hello-world.c -o hello-world && ./hello-world
 ```
 
-The expected program output is `Hello, World!`. Return to the [first-session guide](../start-here.md) for the exercise and next steps.
+The expected program output is `Hello, World!`. Return to the [first program](../start-here.md#3-workshop) at step 3. Stay in `01-c-fundamentals`, you are already there.
 
 ## Cleanup or uninstall
 

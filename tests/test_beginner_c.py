@@ -3,6 +3,7 @@ from pathlib import Path
 import re
 import shutil
 import subprocess
+import tempfile
 import unittest
 from unittest.mock import patch
 
@@ -23,6 +24,7 @@ DIRECT_LESSONS = tuple(
         "03-if-else.c",
         "04-loops.c",
         "05-functions.c",
+        "06-strings.c",
     )
 )
 NON_EXECUTABLE_C = re.compile(
@@ -89,7 +91,8 @@ class BeginnerCCompilerTests(unittest.TestCase):
 
     def test_all_beginner_examples_and_lessons_compile(self):
         topic_examples = tuple(sorted((BEGINNER_ROOT / "topics").rglob("example.c")))
-        sources = topic_examples + DIRECT_LESSONS
+        starters = tuple(sorted((BEGINNER_ROOT / "exercises").glob("*.c")))
+        sources = topic_examples + DIRECT_LESSONS + starters
         command = compiler_command(sources[0])
         if command is None:
             self.skipTest("no supported C compiler found")
@@ -110,6 +113,91 @@ class BeginnerCCompilerTests(unittest.TestCase):
                     f"{source.relative_to(ROOT)} failed syntax validation\n"
                     f"stdout:\n{completed.stdout}\n"
                     f"stderr:\n{completed.stderr}",
+                )
+
+
+class BeginnerCRuntimeTests(unittest.TestCase):
+    def setUp(self):
+        command = compiler_command(DIRECT_LESSONS[0])
+        if command is None:
+            self.skipTest("no supported C compiler found")
+        self.compiler = command[0]
+        workspace = tempfile.TemporaryDirectory()
+        self.addCleanup(workspace.cleanup)
+        self.directory = Path(workspace.name)
+        self.binaries = {}
+
+    def run_program(self, relative, *, user_input="", exit_code=0):
+        if relative not in self.binaries:
+            source = BEGINNER_ROOT / relative
+            binary = self.directory / f"program{len(self.binaries)}"
+            if os.name == "nt":
+                binary = binary.with_suffix(".exe")
+                flags = ["/nologo", "/std:c11", "/W4", "/utf-8", f"/Fe:{binary}"]
+            else:
+                flags = ["-std=c11", "-Wall", "-Wextra", "-o", str(binary)]
+            build = subprocess.run(
+                [self.compiler, *flags, str(source)],
+                cwd=self.directory, capture_output=True, text=True, timeout=30,
+            )
+            self.assertEqual(build.returncode, 0, build.stdout + build.stderr)
+            self.binaries[relative] = binary
+        result = subprocess.run(
+            [str(self.binaries[relative])], cwd=self.directory, input=user_input,
+            capture_output=True, text=True, timeout=5,
+        )
+        self.assertEqual(result.returncode, exit_code, result.stderr + result.stdout)
+        return result.stdout
+
+    def test_lesson_results(self):
+        self.assertEqual(self.run_program("lessons/01-hello-world.c"), "Hello, World!\n")
+        for name, line in (
+            ("02-variables.c", "Score : 1000 points"),
+            ("03-if-else.c", "Grade : C - Bien"),
+            ("04-loops.c", "Tour numero 5"),
+            ("05-functions.c", "5 + 3 = 8"),
+        ):
+            with self.subTest(lesson=name):
+                self.assertIn(line, self.run_program("lessons/" + name))
+        self.assertEqual(
+            self.run_program("lessons/06-strings.c"),
+            "[CODE]\n0 C\n1 O\n2 D\n3 E\nlength = 4\n[MODE]\n",
+        )
+
+    def test_ticket_office_example(self):
+        self.assertEqual(
+            self.run_program("solutions/tickets.c"),
+            "Cinema\nTicket 1\nTicket 2\nTicket 3\n3 x 6 = 18\n",
+        )
+
+    def test_ticket_title_reads_one_line(self):
+        example = "topics/07bis-Chaines/example.c"
+        for title in ("La Lune", "A" * 40):
+            with self.subTest(title=title):
+                self.assertEqual(
+                    self.run_program(example, user_input=title + "\n"),
+                    f"Film?\nTicket [{title}]\nBytes = {len(title)}\n",
+                )
+        for title in ("", "A" * 41):
+            with self.subTest(title=title):
+                self.assertEqual(
+                    self.run_program(example, user_input=title + "\n", exit_code=1),
+                    "Film?\nExpected 1-40 bytes\n",
+                )
+        self.assertEqual(
+            self.run_program(example, exit_code=1),
+            "Film?\nNo input\n",
+        )
+
+    def test_solutions_match_learner_output_files(self):
+        for stem in ("ex01-calculator", "ex02-fizzbuzz", "ex03-string-reverse"):
+            with self.subTest(exercise=stem):
+                starter = BEGINNER_ROOT / "exercises" / f"{stem}.c"
+                expected = BEGINNER_ROOT / "expected" / f"{stem}.txt"
+                self.assertTrue(starter.is_file())
+                self.assertEqual(
+                    self.run_program(f"solutions/{stem}.c"),
+                    expected.read_text(encoding="utf-8"),
                 )
 
 

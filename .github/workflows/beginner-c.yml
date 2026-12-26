@@ -1,4 +1,4 @@
-name: Beginner C syntax
+name: Beginner C checks
 
 "on":
   pull_request:
@@ -29,11 +29,11 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Validate beginner C syntax on Unix
+      - name: Check beginner C builds and output on Unix
         if: runner.os != 'Windows'
         run: python3 -m unittest tests.test_beginner_c -v
 
-      - name: Validate beginner C syntax on Windows
+      - name: Check beginner C builds and output on Windows
         if: runner.os == 'Windows'
         shell: pwsh
         run: |

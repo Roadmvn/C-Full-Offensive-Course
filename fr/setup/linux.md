@@ -2,7 +2,9 @@
 
 # Installation Linux : GCC ou Clang
 
-Git est requis pour cloner le dépôt du cours. Installez Git, un compilateur C, `make` et `gdb`. Les commandes de paquets ci-dessous sont regroupées par distribution ; exécutez uniquement le bloc correspondant à votre système. Les [téléchargements Git officiels](https://git-scm.com/downloads/) fournissent une autre méthode si votre distribution ne propose pas Git.
+Si `gcc --version` ou `clang --version` fonctionne déjà, passez à la compilation. Les commandes ci-dessous installent GCC et les outils de base. Utilisez uniquement le bloc de votre distribution.
+
+Git est requis pour cloner le dépôt du cours. Si vous utilisez Git, vérifiez `git --version` et consultez les [téléchargements Git](https://git-scm.com/downloads/) si nécessaire. L’archive ZIP fonctionne sans Git.
 
 ## 1. Installer les outils
 
@@ -10,36 +12,30 @@ Git est requis pour cloner le dépôt du cours. Installez Git, un compilateur C,
 
 ```bash
 sudo apt update
-sudo apt install git build-essential clang gdb
+sudo apt install build-essential
 ```
 
 **Fedora :**
 
 ```bash
-sudo dnf install git gcc clang make gdb
+sudo dnf install gcc glibc-devel
 ```
 
 **Arch Linux :**
 
 ```bash
-sudo pacman -Syu --needed git base-devel clang gdb
+sudo pacman -Syu --needed base-devel
 ```
 
 Ces commandes modifient les paquets système et peuvent demander votre mot de passe administrateur. Ne combinez pas les commandes de distributions différentes.
 
-## 2. Vérifier les outils
-
-Les exemples ci-dessus installent GCC et Clang afin de pouvoir les comparer. Un seul des deux suffit pour compiler la première leçon.
+## 2. Vérifier le compilateur
 
 ```bash
-git --version
 gcc --version
-clang --version
-make --version
-gdb --version
 ```
 
-Chaque commande doit afficher le nom et la version de l'outil. S'il en manque un, utilisez le gestionnaire de paquets de votre distribution pour confirmer que son installation s'est terminée.
+Vous devez voir la version de GCC. Si vous utilisez déjà Clang, vérifiez plutôt `clang --version`. Un seul compilateur suffit.
 
 ## 3. Vérifier la première compilation
 
@@ -47,19 +43,17 @@ Depuis la racine du dépôt, compilez avec GCC :
 
 ```bash
 cd 01-c-fundamentals
-gcc lessons/01-hello-world.c -o hello-world
-./hello-world
+gcc -std=c11 -Wall -Wextra lessons/01-hello-world.c -o hello-world && ./hello-world
 ```
 
 ou avec Clang :
 
 ```bash
 cd 01-c-fundamentals
-clang lessons/01-hello-world.c -o hello-world
-./hello-world
+clang -std=c11 -Wall -Wextra lessons/01-hello-world.c -o hello-world && ./hello-world
 ```
 
-La sortie attendue du programme est `Hello, World!`. Revenez au [guide de première session](../start-here.md) pour l'exercice et la suite.
+La sortie attendue du programme est `Hello, World!`. Revenez au [premier programme](../start-here.md#3-atelier) à l’étape 3. Restez dans `01-c-fundamentals`, vous y êtes déjà.
 
 ## Nettoyage ou désinstallation
 

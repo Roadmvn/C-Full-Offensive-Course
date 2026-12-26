@@ -1,29 +1,10 @@
-/*
- * ============================================================================
- * LESSON 04 : Boucles - Repeter des actions
- * ============================================================================
- *
- * OBJECTIF : Faire repeter des instructions sans copier-coller
- * PREREQUIS : Lesson 03 (If/Else)
- * COMPILE  : cl 04-loops.c
- *
- * ============================================================================
- * ANALOGIE ENFANT 5 ANS :
- *
- * Imagine que tu dois colorier 10 cases :
- *
- * SANS boucle : "colorie case 1, colorie case 2, colorie case 3..."
- *               (tu dois ecrire 10 fois la meme chose)
- *
- * AVEC boucle : "repete 10 fois : colorie la case suivante"
- *               (une seule instruction, executee 10 fois)
- *
- * ============================================================================
+/* FR  Dans la premiere boucle, compare i <= 5 et i < 5.
+ * EN  In the first loop, compare i <= 5 with i < 5.
  */
 
 #include <stdio.h>
 
-int main()
+int main(void)
 {
     // ========================================================================
     // PARTIE 1 : LA BOUCLE FOR (quand on connait le nombre de repetitions)

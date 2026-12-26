@@ -1,41 +1,43 @@
-/*
- * SOLUTION - Exercice 03 : String Reverse
+/* FR : Inverser une chaine ASCII sur place.
+ * EN : Reverse an ASCII string in place.
  */
-
 #include <stdio.h>
 
-int main()
+void reverse(char text[])
 {
-    printf("=== STRING REVERSE ===\n\n");
-
-    char str[] = "HELLO";
-
-    printf("String originale : %s\n", str);
-
-    // Calculer la longueur
-    int len = 0;
-    while (str[len] != '\0')
-    {
-        len++;
+    /* FR : Le premier '\0' marque la fin. Il ne compte pas comme une lettre.
+     * EN : The first '\0' marks the end. It does not count as a letter.
+     */
+    size_t length = 0;
+    while (text[length] != '\0') {
+        length++;
     }
 
-    printf("Longueur : %d\n", len);
-
-    // Inverser en place
-    int i = 0;
-    int j = len - 1;
-
-    while (i < j)
-    {
-        char temp = str[i];
-        str[i] = str[j];
-        str[j] = temp;
-
-        i++;
-        j--;
+    /* FR : Echange chaque paire une seule fois. Aucun tour pour "" ou "A".
+     * EN : Swap each pair just once. No iterations for "" or "A".
+     */
+    for (size_t left = 0; left < length / 2; left++) {
+        size_t right = length - 1 - left;
+        char saved = text[left];
+        text[left] = text[right];
+        text[right] = saved;
     }
+}
 
-    printf("String inversee  : %s\n", str);
+int main(void)
+{
+    char odd[] = "HELLO";
+    char even[] = "CHAT";
+    char single[] = "A";
+    char empty[] = "";
 
+    reverse(odd);
+    printf("[%s]\n", odd);
+    reverse(even);
+    printf("[%s]\n", even);
+    reverse(single);
+    printf("[%s]\n", single);
+    reverse(empty);
+    printf("[%s]\n", empty);
     return 0;
 }

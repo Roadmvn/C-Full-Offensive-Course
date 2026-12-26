@@ -23,6 +23,8 @@ FROZEN_BASELINE_RECORDS_SHA256 = (
 REQUIRED_LOCALIZED = (
     Path("README.md"),
     Path("start-here.md"),
+    Path("practice.md"),
+    Path("exercises.md"),
     Path("paths.md"),
     Path("setup/windows.md"),
     Path("setup/linux.md"),

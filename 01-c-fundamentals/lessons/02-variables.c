@@ -1,38 +1,17 @@
-/*
- * ============================================================================
- * LESSON 02 : Variables - Les boites de rangement de l'ordinateur
- * ============================================================================
- *
- * OBJECTIF : Comprendre comment stocker des valeurs en memoire
- * PREREQUIS : Lesson 01 (Hello World)
- * COMPILE  : cl 02-variables.c
- *
- * ============================================================================
- * ANALOGIE ENFANT 5 ANS :
- *
- * Imagine des boites de rangement avec des etiquettes :
- * - Chaque boite a un NOM (l'etiquette)
- * - Chaque boite contient UNE VALEUR (ce qu'il y a dedans)
- * - Il existe differentes TAILLES de boites (types)
- *
- * Exemple :
- *   Boite "age"       -> contient 25
- *   Boite "prix"      -> contient 19.99
- *   Boite "initiale"  -> contient 'T'
- *
- * ============================================================================
+/* FR  Change le score de 1000 a 1050. Quelle ligne change ?
+ * EN  Change the score from 1000 to 1050. Which line changes?
  */
 
 #include <stdio.h>
 
-int main()
+int main(void)
 {
     // ========================================================================
-    // PARTIE 1 : LES TYPES DE BOITES (types de variables)
+    // PARTIE 1 : TYPES DE VARIABLES
     // ========================================================================
 
     // TYPE 1 : int (integer = nombre entier)
-    // Peut stocker : -2 milliards a +2 milliards (environ)
+    // La plage depend de la machine. <limits.h> donne INT_MIN et INT_MAX.
     // Utilise : pour les compteurs, ages, quantites
 
     int age = 25;
@@ -81,7 +60,7 @@ int main()
 
 
     // ========================================================================
-    // PARTIE 2 : MODIFIER LE CONTENU DES BOITES
+    // PARTIE 2 : MODIFIER UNE VARIABLE
     // ========================================================================
 
     printf("\n=== MODIFICATION ===\n");
@@ -142,11 +121,11 @@ int main()
  * ============================================================================
  * PIEGES COURANTS :
  *
- * 1. Oublier d'initialiser : int x; (x contient n'importe quoi!)
+ * 1. Oublier d'initialiser : int x; (ne pas lire x avant de lui donner une valeur)
  *    -> Toujours ecrire : int x = 0;
  *
  * 2. Mauvais type pour printf : printf("%d", 3.14);
- *    -> Affiche n'importe quoi ! Utilise %f pour les float
+ *    -> Comportement indefini. Utilise %f pour un nombre a virgule.
  *
  * 3. Guillemets doubles pour char : char c = "A";
  *    -> ERREUR ! Utilise guillemets simples : char c = 'A';

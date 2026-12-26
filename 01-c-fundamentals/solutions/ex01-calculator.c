@@ -1,53 +1,40 @@
-/*
- * SOLUTION - Exercice 01 : Calculatrice
- */
-
 #include <stdio.h>
 
-int main()
+void calculate(int a, char op, int b)
 {
-    printf("Calculatrice Simple\n");
-    printf("====================\n\n");
+    printf("%d %c %d = ", a, op, b);
 
-    // Variables
-    int a = 10;
-    int b = 3;
-    char op = '+';
-
-    // Affichage
-    printf("a = %d\n", a);
-    printf("b = %d\n", b);
-    printf("Operateur : %c\n\n", op);
-
-    // Calcul selon operateur
     if (op == '+')
     {
-        printf("%d + %d = %d\n", a, b, a + b);
+        printf("%d\n", a + b);
     }
     else if (op == '-')
     {
-        printf("%d - %d = %d\n", a, b, a - b);
+        printf("%d\n", a - b);
     }
     else if (op == '*')
     {
-        printf("%d * %d = %d\n", a, b, a * b);
+        printf("%d\n", a * b);
     }
-    else if (op == '/')
+    else if (op == '/' && b != 0)
     {
-        if (b == 0)
-        {
-            printf("Erreur : division par zero !\n");
-        }
-        else
-        {
-            float resultat = (float)a / (float)b;
-            printf("%d / %d = %.2f\n", a, b, resultat);
-        }
+        // FR : Convertir avant de diviser conserve la partie decimale.
+        // EN: Convert before dividing to keep the fractional part.
+        printf("%.2f\n", (double)a / b);
     }
     else
     {
-        printf("Operateur inconnu : %c\n", op);
+        printf("ERROR\n");
     }
+}
 
+int main(void)
+{
+    calculate(10, '+', 3);
+    calculate(3, '-', 10);
+    calculate(4, '*', 5);
+    calculate(10, '/', 3);
+    calculate(10, '/', 0);
+    calculate(7, '?', 2);
     return 0;
 }

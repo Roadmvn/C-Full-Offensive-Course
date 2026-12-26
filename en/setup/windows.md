@@ -6,6 +6,8 @@ This guide installs the Microsoft C compiler used by the first lesson. Use a sup
 
 ## Git prerequisite
 
+If you use the ZIP archive, skip ahead to step 1.
+
 Git is required to clone the course repository. Install the Windows version from the [official Git downloads](https://git-scm.com/downloads/), reopen your terminal, and verify it:
 
 ```batch
@@ -42,11 +44,10 @@ Open the repository root in the Developer Command Prompt, then run:
 
 ```batch
 cd 01-c-fundamentals
-cl lessons\01-hello-world.c /Fe:hello-world.exe
-hello-world.exe
+cl /nologo /std:c11 /W4 lessons\01-hello-world.c /Fe:hello-world.exe && hello-world.exe
 ```
 
-The expected program output is `Hello, World!`. Return to the [first-session guide](../start-here.md) for the exercise and next steps.
+The expected program output is `Hello, World!`. Return to the [first program](../start-here.md#3-workshop) at step 3. Stay in `01-c-fundamentals`, you are already there.
 
 ## Cleanup or uninstall
 

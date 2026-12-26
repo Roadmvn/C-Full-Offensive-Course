@@ -590,7 +590,7 @@ int main(void) {
 
 ## Prochaine étape
 
-**Module suivant →** [02 - Variables et Types](../02_variables_types/)
+**Module suivant →** [02 - Variables et Types](../02-Variables-Types/Cours.md)
 
 ---
 

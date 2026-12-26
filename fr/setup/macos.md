@@ -36,11 +36,10 @@ Depuis la racine du dépôt, exécutez :
 
 ```bash
 cd 01-c-fundamentals
-clang lessons/01-hello-world.c -o hello-world
-./hello-world
+clang -std=c11 -Wall -Wextra lessons/01-hello-world.c -o hello-world && ./hello-world
 ```
 
-La sortie attendue du programme est `Hello, World!`. Revenez au [guide de première session](../start-here.md) pour l'exercice et la suite.
+La sortie attendue du programme est `Hello, World!`. Revenez au [premier programme](../start-here.md#3-atelier) à l’étape 3. Restez dans `01-c-fundamentals`, vous y êtes déjà.
 
 ## Nettoyage ou désinstallation
 

@@ -1,30 +1,10 @@
-/*
- * ============================================================================
- * LESSON 03 : If/Else - Prendre des decisions
- * ============================================================================
- *
- * OBJECTIF : Faire executer du code selon des conditions
- * PREREQUIS : Lesson 02 (Variables)
- * COMPILE  : cl 03-if-else.c
- *
- * ============================================================================
- * ANALOGIE ENFANT 5 ANS :
- *
- * C'est comme un carrefour avec des panneaux :
- *
- * SI (if) il pleut :
- *     -> Prendre le parapluie
- * SINON (else) :
- *     -> Mettre les lunettes de soleil
- *
- * L'ordinateur ne fait qu'UN seul chemin, jamais les deux !
- *
- * ============================================================================
+/* FR  Essaie les notes 79 et 80. Pourquoi la lettre change-t-elle ?
+ * EN  Try grades 79 and 80. Why does the letter change?
  */
 
 #include <stdio.h>
 
-int main()
+int main(void)
 {
     // ========================================================================
     // PARTIE 1 : IF SIMPLE

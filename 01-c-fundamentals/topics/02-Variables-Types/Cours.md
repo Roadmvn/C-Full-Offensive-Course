@@ -347,7 +347,7 @@ struct Packet {
 
 ## Prochaine étape
 
-**Module suivant →** [03 - Opérateurs](../03_operators/)
+**Module suivant →** [03 - Opérateurs](../03-Operateurs/Cours.md)
 
 ---
 

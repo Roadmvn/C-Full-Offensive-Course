@@ -384,7 +384,7 @@ void xor_decode(char* data, int len, char key);
 
 ## Prochaine étape
 
-**Module suivant →** [09 - Pointeurs Basics](../09_pointers_basics/)
+**Module suivant →** [09 - Pointeurs Basics](../08-Pointeurs-Bases/Cours.md)
 
 ---
 

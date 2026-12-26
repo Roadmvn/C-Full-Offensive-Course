@@ -1,33 +1,8 @@
-# Phase 0 : Prerequis Fondamentaux
+# Comprendre la machine
 
-```
-┌─────────────────────────────────────────────────────────────────────────────┐
-│                                                                             │
-│   "Avant de programmer, il faut comprendre la machine."                     │
-│                                                                             │
-│   Ce module pose les bases absolues. Sans ces connaissances,                │
-│   vous ne ferez que repeter des incantations magiques.                      │
-│   Avec elles, vous comprendrez reellement ce qui se passe.                  │
-│                                                                             │
-└─────────────────────────────────────────────────────────────────────────────┘
-```
+Pour écrire votre premier programme, commencez par [l’atelier C](../fr/start-here.md) · [First C program](../en/start-here.md).
 
-## Vue d'ensemble
-
-Cette phase est le **point de depart absolu** du parcours. Elle couvre les concepts fondamentaux de l'informatique que tout developpeur d'outils offensifs doit maitriser.
-
-```
-┌─────────────────────────────────────────────────────────────────┐
-│                    APPLICATIONS DIRECTES                        │
-├─────────────────────────────────────────────────────────────────┤
-│                                                                 │
-│  BINAIRE/HEXA        →   Lecture de shellcode, patches         │
-│  CPU & REGISTRES     →   Reverse engineering, ROP chains       │
-│  MEMOIRE             →   Buffer overflow, injection            │
-│  SYSTEME D'EXPLOIT.  →   Elevation de privileges               │
-│                                                                 │
-└─────────────────────────────────────────────────────────────────┘
-```
+Ces cinq lectures et leurs exercices écrits peuvent se faire en parallèle. Si vous venez de compiler votre premier fichier, [Du code source à l’exécution](lessons/05-code-a-execution.md) explique ce qu’il est devenu.
 
 ## Objectifs d'apprentissage
 
@@ -62,7 +37,7 @@ A la fin de cette phase, vous serez capable de :
 
 ## Prerequis
 
-**Aucun.** Ce module est le point de depart absolu.
+**Aucun.** Vous pouvez lire ces chapitres sans compilateur.
 
 ## Temps Estime
 

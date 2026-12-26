@@ -8,6 +8,8 @@ GIT_DOWNLOADS = "https://git-scm.com/downloads/"
 
 REQUIRED_LOCALIZED = (
     "start-here.md",
+    "practice.md",
+    "exercises.md",
     "paths.md",
     "setup/windows.md",
     "setup/linux.md",
@@ -17,6 +19,8 @@ REQUIRED_LOCALIZED = (
 
 README_NAVIGATION = (
     "start-here.md",
+    "practice.md",
+    "exercises.md",
     "paths.md",
     "safety/lab-safety.md",
 )

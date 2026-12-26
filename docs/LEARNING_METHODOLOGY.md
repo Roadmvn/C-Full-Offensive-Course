@@ -9,9 +9,15 @@
    ╚═══════════════════════════════════════════════════════════════════════════╝
 ```
 
-## Philosophie Pedagogique
+## Débuter en C
 
-Ce cours est concu pour emmener quelqu'un qui n'a **aucune connaissance prealable** jusqu'a la capacite d'ecrire des outils offensifs de niveau professionnel. Chaque concept est explique en profondeur, avec la theorie qui precede toujours la pratique.
+Commencez par [écrire un programme](../fr/start-here.md), puis [construisez une billetterie](../fr/practice.md) et [testez vos fonctions](../fr/exercises.md). À chaque modification, prédisez ce qui changera à l’écran avant de compiler. Les lectures sur la machine peuvent accompagner les exercices.
+
+[First program](../en/start-here.md) · [Ticket office](../en/practice.md) · [Exercises](../en/exercises.md)
+
+## Plan historique du cursus
+
+Le parcours ci-dessous décrit les objectifs de long terme. Consultez le [statut des sujets](../content/curriculum.json) avant de choisir un chapitre avancé.
 
 ### La Pyramide d'Apprentissage
 
@@ -54,16 +60,6 @@ Ce cours est concu pour emmener quelqu'un qui n'a **aucune connaissance prealabl
 │                                                                             │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
-
-### Principes Directeurs
-
-1. **Jamais de magie** - Tout est explique, rien n'est "juste comme ca"
-2. **Theorie d'abord** - Comprendre le "pourquoi" avant le "comment"
-3. **Progression logique** - Chaque concept s'appuie sur le precedent
-4. **Pratique reelle** - Pas d'exemples jouets, tout est utilisable
-5. **Autonomie complete** - Tout est inclus, aucune ressource externe necessaire
-
----
 
 ## Comment Utiliser ce Cours
 
@@ -110,7 +106,7 @@ Pour chaque module, suivez ce cycle :
 
 ### Les Regles d'Or
 
-1. **Ne sautez pas de modules** - Meme si vous pensez connaitre, revisez
+1. **Vérifiez vos acquis** en essayant le défi de chaque étape.
 2. **Tapez le code vous-meme** - Ne copiez-collez pas, meme pour les exemples
 3. **Echouez d'abord** - Essayez les exercices avant de voir les solutions
 4. **Experimentez** - Modifiez le code pour voir ce qui se passe

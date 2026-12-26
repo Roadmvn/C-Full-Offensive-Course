@@ -2,17 +2,22 @@
 
 # C Offensive Security Journey
 
-A free, progressive path for learning systems-level C for authorized security research, from computing prerequisites to hands-on Windows, Linux, and macOS labs.
+## Learn C from scratch
 
-> Content status: 216 units are inventoried. Readiness is audited publicly; incomplete material stays available and is labeled `Draft`.
+You can write your first line of C today. The first programs run locally on Windows, Linux or macOS.
 
-[Start here](start-here.md) · [Choose a path](paths.md) · [Lab safety](safety/lab-safety.md)
+| Step | What you will do | How to tell it worked |
+|---|---|---|
+| **[1. First program](start-here.md)** | Create a file, compile it and fix an error | Your own message appears on two lines. |
+| [2. Movie ticket office](practice.md) | Use variables, a condition, a loop and a function | Two tickets cost €16 and three cost €18. |
+| [3. Three exercises](exercises.md) | Write a calculator, solve FizzBuzz and reverse a string | All three comparisons match, including edge cases. |
+| [4. Self-assessment](../01-c-fundamentals/CHECKPOINT.md) | Change the pricing rule without help | Your program passes the new cases. |
 
-[Methodology](../docs/LEARNING_METHODOLOGY.md) · [Current French curriculum](../00-prerequisites/README.md) · [Français](../fr/README.md)
+You can read the [computing background in French](../00-prerequisites/README.md) alongside the lessons. Both languages use the same six C examples in the [introductory module](../01-c-fundamentals/README.md). The [inventory](../content/curriculum.json) separately tracks 216 topics, currently labeled `Draft`.
+
+[Choose a path](paths.md) · [Lab safety](safety/lab-safety.md) · [Methodology](../docs/LEARNING_METHODOLOGY.md)
 
 > Educational use only. Run security labs only on systems you own or are explicitly authorized to test, inside an isolated environment.
-
-All C source and lab artifacts remain shared in the historical course directories; they are never copied into the language portals. Advanced material remains visible when it is `Draft`, with that status shown clearly.
 
 ## Four curriculum paths
 
@@ -21,9 +26,8 @@ All C source and lab artifacts remain shared in the historical course directorie
 3. **Linux or macOS specialization:** choose section `08` or `09` after memory and assembly in sections `02` and `03`.
 4. **Advanced reference:** use section `10` as optional material outside the 12-week promise.
 
-## Learning approach
-
-The course starts with how a computer represents data and executes programs, then builds through C fundamentals, memory, x64 assembly, operating-system internals, networking, and integrated projects. Theory, shared examples, exercises, and solutions are kept together at different audited maturity levels.
+<details>
+<summary>Historical roadmap and repository map</summary>
 
 ## 12-week core roadmap
 
@@ -46,48 +50,6 @@ The following historical, aspirational roadmap preserves the original direction 
 | 4 | 12 | Obfuscation concepts, compilation, testing | Final beacon |
 
 The Linux, macOS, and advanced-reference sections remain available after the core and are not included in the 12-week estimate.
-
-## Quick start
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/Roadmvn/C-Full-Offensive-Course.git
-cd C-Full-Offensive-Course
-```
-
-### 2. Install Visual Studio Build Tools
-
-- Download [Visual Studio Build Tools](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2022).
-- Install the **Desktop development with C++** workload.
-
-### 3. Read the prerequisites or go to C fundamentals
-
-```bash
-# Absolute beginners: reading and written exercises only
-cd 00-prerequisites
-
-# When you finish reading, return to the repository root
-cd ..
-```
-
-If you already understand the computing basics, stay at the repository root and continue to step 4. The `00-prerequisites` directory contains no C source; compilation begins in `01-c-fundamentals`.
-
-### 4. Compile the first shared lesson
-
-Open a **Developer Command Prompt for Visual Studio**, then run these commands from the repository root:
-
-```batch
-cd 01-c-fundamentals
-cl lessons\01-hello-world.c
-01-hello-world.exe
-```
-
-Expected output:
-
-```text
-Hello, World!
-```
 
 ## Repository map
 
@@ -132,6 +94,8 @@ See [LEARNING_METHODOLOGY.md](../docs/LEARNING_METHODOLOGY.md) for the learning 
 | `08-linux` | Syscalls, ELF, eBPF, containers |
 | `09-macos` | Mach-O, TCC, SIP, dylibs, ARM64 |
 | `10-advanced` | Hypervisors, firmware, hardware, AI security |
+
+</details>
 
 ## Safety and authorization
 

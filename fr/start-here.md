@@ -1,136 +1,114 @@
 **Français** · [English](../en/start-here.md)
 
-# Bien démarrer : vérifier votre première compilation C
+# Écrire votre premier programme en C
 
-Ce guide accompagne votre première session. Vous allez choisir le bon point d'entrée, installer une chaîne d'outils C, compiler la première leçon partagée, puis supprimer le fichier généré.
+Votre premier objectif est d’afficher deux lignes de votre choix. Vous pouvez commencer sans connaître le binaire ni le fonctionnement du processeur. Un éditeur de texte et un compilateur suffisent pour ces exercices locaux.
 
-> Avant tout laboratoire de sécurité, validez les [règles de sécurité du labo](safety/lab-safety.md). La première leçon C ci-dessous est un exercice normal de programmation locale et ne nécessite pas de labo de sécurité.
+## 1. Préparer le poste
 
-## 1. Choisir votre point de départ
+L’**éditeur** sert à écrire du texte. Le **terminal** est la fenêtre où vous tapez une commande puis appuyez sur Entrée. Le **compilateur** transforme le fichier texte en programme exécutable.
 
-- **Les notions de binaire, CPU, mémoire ou système d'exploitation sont nouvelles pour vous :** lisez d'abord [`00-prerequisites`](../00-prerequisites/README.md) et faites ses exercices écrits.
-- **Vous maîtrisez déjà ces notions :** commencez directement par les fondamentaux C ci-dessous.
+Choisissez **une** ligne du tableau pour tout le parcours. Si le compilateur manque, faites les étapes 1 et 2 du guide correspondant, puis revenez ici.
 
-`00-prerequisites` est réservé à la lecture : il contient des explications et des exercices écrits, mais pas `01-hello-world.c`. La compilation commence dans `01-c-fundamentals`.
+| Système | Terminal | Vérification |
+|---|---|---|
+| [Windows](setup/windows.md) | Developer Command Prompt for Visual Studio | `cl` |
+| [Linux](setup/linux.md) | Terminal | `gcc --version` ou `clang --version` |
+| [macOS](setup/macos.md) | Terminal | `clang --version` |
 
-## 2. Vérifier Git et cloner le dépôt
+**Windows avec Ubuntu sous WSL** — si vous disposez déjà de cet environnement, ouvrez Ubuntu et suivez la ligne Linux. Vous pouvez aussi taper `wsl` depuis un terminal Windows ouvert dans le dossier du cours, puis vérifier `gcc --version`. Gardez ensuite le même terminal Linux.
 
-Git est requis pour télécharger et mettre à jour le cours. Vérifiez-le avant le clonage :
+Si le terminal affiche le nom et la version du compilateur, continuez. Si le guide d’installation vous a déjà fait afficher `Hello, World!`, restez dans `01-c-fundamentals` et [passez à l’écriture](#3-atelier).
+
+## 2. Ouvrir le dossier du cours
+
+**Le cours est déjà sur votre disque ?** Ouvrez le terminal dans le dossier qui contient `README.md` et `01-c-fundamentals`. Pour changer de dossier, tapez `cd` suivi d’une espace et du chemin entre guillemets. Sous Windows, utilisez `cd /d` pour changer aussi de lecteur.
+
+**Vous partez de GitHub ?** À la racine du dépôt, choisissez **Code → Download ZIP**, extrayez l’archive et ouvrez le dossier extrait. Si vous avez déjà les fichiers, passez directement à la commande qui suit l’encadré.
+
+<details>
+<summary>Autre possibilité pour télécharger le cours avec Git</summary>
+
+Vérifiez d’abord que Git est disponible.
 
 ```bash
 git --version
 ```
 
-Si la commande est introuvable, installez Git pour votre système depuis les [téléchargements Git officiels](https://git-scm.com/downloads/), rouvrez le terminal, puis exécutez à nouveau `git --version`.
-
-Clonez ensuite le dépôt :
+Si nécessaire, [installez Git](https://git-scm.com/downloads/) et rouvrez le terminal. Depuis un dossier où vous pouvez écrire, exécutez une seule fois les deux commandes suivantes.
 
 ```bash
 git clone https://github.com/Roadmvn/C-Full-Offensive-Course.git
 cd C-Full-Offensive-Course
 ```
 
-Si vous avez déjà cloné le dépôt, ouvrez plutôt un terminal à sa racine.
+</details>
 
-## 3. Sélectionner une chaîne d'outils
-
-Suivez le guide correspondant à votre système d'exploitation :
-
-- [Windows avec MSVC](setup/windows.md)
-- [Linux avec GCC ou Clang](setup/linux.md)
-- [macOS avec Clang](setup/macos.md)
-
-Un seul compilateur suffit. N'installez pas toutes les chaînes d'outils sauf si un autre projet les exige.
-
-## 4. Vérifier le compilateur
-
-Exécutez la commande correspondant à la chaîne d'outils choisie.
-
-**MSVC, dans un Developer Command Prompt for Visual Studio :**
-
-```batch
-cl
-```
-
-**GCC :**
-
-```bash
-gcc --version
-```
-
-**Clang :**
-
-```bash
-clang --version
-```
-
-Le nom et la version du compilateur doivent s'afficher. Si la commande est introuvable, revenez au guide d'installation correspondant avant de continuer.
-
-## 5. Entrer dans le module des fondamentaux C
-
-Depuis la racine du dépôt, exécutez exactement :
+Depuis la racine du cours, entrez dans le module. Si vous y êtes déjà, ignorez cette commande.
 
 ```bash
 cd 01-c-fundamentals
 ```
 
-La source reste dans un emplacement partagé unique : [`../01-c-fundamentals/lessons/01-hello-world.c`](../01-c-fundamentals/lessons/01-hello-world.c). Les portails français et anglais ne la copient pas.
+Tapez `dir` sous Windows ou `ls` sous Linux et macOS. Vous devez voir `lessons`, `exercises` et `solutions`. Gardez ce terminal ouvert.
 
-## 6. Compiler et exécuter la leçon
+## 3. Atelier
 
-Choisissez les commandes de votre compilateur.
+1. Dans votre éditeur, ouvrez le dossier `01-c-fundamentals`. Créez un fichier texte nommé `atelier.c` juste à côté du dossier `lessons`. Vérifiez que le nom ne finit pas par `.txt`.
+2. Ouvrez le [modèle de départ](../01-c-fundamentals/lessons/01-hello-world.c) dans un autre onglet. Tapez dans votre fichier les lignes de `#include` jusqu’à l’accolade fermante `}`. Le commentaire en bas est facultatif.
+3. Enregistrez. Dans le terminal, lancez **une seule** des commandes ci-dessous. La partie après `&&` démarre le programme uniquement si la compilation a réussi.
 
-**MSVC :**
+**Windows · MSVC**
 
 ```batch
-cl lessons\01-hello-world.c /Fe:hello-world.exe
-hello-world.exe
+cl /nologo /std:c11 /W4 atelier.c /Fe:program.exe && program.exe
 ```
 
-**GCC :**
+**Linux · GCC**
 
 ```bash
-gcc lessons/01-hello-world.c -o hello-world
-./hello-world
+gcc -std=c11 -Wall -Wextra atelier.c -o program && ./program
 ```
 
-**Clang :**
+**Linux ou macOS · Clang**
 
 ```bash
-clang lessons/01-hello-world.c -o hello-world
-./hello-world
+clang -std=c11 -Wall -Wextra atelier.c -o program && ./program
 ```
 
-Sortie attendue :
+La dernière ligne doit être celle-ci.
 
 ```text
 Hello, World!
 ```
 
-Si la compilation échoue, lisez la première ligne d'erreur, confirmez que le terminal se trouve encore dans `01-c-fundamentals`, puis vérifiez à nouveau le compilateur.
+## 4. Lire et modifier le programme
 
-## 7. Faire le premier exercice
+| Dans le fichier | Rôle |
+|---|---|
+| `#include <stdio.h>` | Rend disponible la déclaration de `printf` pour le compilateur. |
+| `int main(void)` | Le programme commence dans cette fonction. Elle ne reçoit aucun argument et renvoie un entier. |
+| `{` et `}` | Délimitent le bloc d’instructions à exécuter. |
+| `printf("Hello, World!\n");` | Affiche le texte entre guillemets. `\n` passe à la ligne et `;` termine cette instruction. |
+| `return 0;` | Termine la fonction et signale le succès au système. Le zéro ne s’affiche pas. |
 
-Ouvrez [`exercises/ex01-calculator.c`](../01-c-fundamentals/exercises/ex01-calculator.c), lisez ses consignes et travaillez dans ce fichier partagé ou dans votre propre branche Git locale. Réutilisez le cycle de compilation et d'exécution que vous venez de vérifier. Ne créez pas de copie sous `en/` ou `fr/`.
+**À vous.** Remplacez le message par `Cinema` en gardant le retour à la ligne. Avant `return 0;`, ajoutez un second appel à `printf` pour afficher `Ticket 1`. Enregistrez, rappelez la commande précédente avec la flèche ↑ et appuyez sur Entrée.
 
-## 8. Supprimer les fichiers de compilation générés
-
-Depuis `01-c-fundamentals`, utilisez la commande correspondant à votre compilation.
-
-**MSVC :**
-
-```batch
-del hello-world.exe 01-hello-world.obj
+```text
+Cinema
+Ticket 1
 ```
 
-**GCC ou Clang :**
+Retirez le premier `\n`. Prévoyez le résultat puis recompilez. Si vous obtenez `CinemaTicket 1`, vous avez trouvé ce qui sépare les lignes. Remettez le retour à la ligne.
 
-```bash
-rm hello-world
-```
+## 5. Réparer une erreur
 
-Ces commandes suppriment uniquement les fichiers générés, pas la source de la leçon.
+Retirez volontairement le `;` du premier appel, enregistrez et recompilez. Le compilateur peut signaler l’erreur **à la ligne suivante**, là où la suite ne lui paraît plus valide. Lisez le premier diagnostic, vérifiez aussi la ligne précédente, rétablissez le caractère et recompilez.
 
-## Suite
+- **Fichier introuvable** — vérifiez le dossier et le nom exact de `atelier.c`.
+- **Ancien message** — enregistrez le bon fichier, puis relancez la commande complète. L’exécutable seul conserve la version précédente.
+- **Commande inconnue** — revenez au guide de votre système. Sous Windows, rouvrez le terminal de développement.
 
-[Choisissez l'un des quatre parcours](paths.md). Avant tout contenu pratique de sécurité, relisez les [règles de sécurité du labo](safety/lab-safety.md).
+**Vous savez faire apparaître les deux lignes et réparer l’erreur ?** Gardez votre fichier et [construisez la billetterie](practice.md).
+
+Pour comprendre ce que le compilateur produit, consultez [Du code source à l’exécution](../00-prerequisites/lessons/05-code-a-execution.md). Les [règles du laboratoire](safety/lab-safety.md) s’appliquent avant tout travail pratique de sécurité.

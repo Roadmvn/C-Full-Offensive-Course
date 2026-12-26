@@ -6,13 +6,15 @@ Commencez par le parcours qui correspond à vos acquis et à votre système d'ex
 
 Tous les travaux pratiques de sécurité sont également soumis aux [règles de sécurité du labo](safety/lab-safety.md).
 
+**Votre premier programme** · Suivez [Bien démarrer](start-here.md), puis [la billetterie](practice.md) et [les exercices](exercises.md). Vous pouvez lire la section 00 en parallèle. Le plan ci-dessous décrit le cursus plus large.
+
 ## 1. Tronc commun débutant en 12 semaines
 
-Suivez les sections partagées dans cet ordre : `00-prerequisites`, `01-c-fundamentals`, `02-memory-pointers`, `03-asm-x64`, `04-windows-fundamentals`, `05-windows-advanced`, `06-network`, puis `07-beacon-dev`. La section `03-asm-x64` précède les internes Windows afin d'introduire d'abord les registres, les conventions d'appel et le comportement de la mémoire.
+Le plan historique enchaîne les sections `00-prerequisites`, `01-c-fundamentals`, `02-memory-pointers`, `03-asm-x64`, `04-windows-fundamentals`, `05-windows-advanced`, `06-network`, puis `07-beacon-dev`. La section `03-asm-x64` précède les internes Windows afin d'introduire d'abord les registres, les conventions d'appel et le comportement de la mémoire.
 
 `03-asm-x64` nécessite un environnement `x86-64` pour ses exercices d'assembleur. Sur un hôte d'une autre architecture, préparez une VM x86-64 avant de commencer ce module.
 
-- **Prérequis :** aucun ; faites les lectures et les exercices écrits de `00-prerequisites` si le modèle de la machine est nouveau pour vous.
+- **Prérequis :** aucun. Consultez les lectures et les exercices écrits de `00-prerequisites` si le modèle de la machine est nouveau pour vous.
 - **Durée estimée :** 12 semaines pour le tronc commun proposé, avec du temps supplémentaire pour toute unité `Draft` ou toute notion à retravailler.
 - **Plateformes :** Windows, Linux ou macOS pour les sections `00` à `02` ; un environnement x86-64 pour `03` ; une VM Windows jetable pour les travaux propres à Windows dans les sections suivantes du tronc commun.
 - **Résultat visé :** des bases opérationnelles en C, mémoire, assembleur x64, concepts Windows, réseau et structure d'un projet intégré. C'est un objectif d'apprentissage, pas la garantie d'un niveau professionnel.
@@ -47,7 +49,3 @@ Utilisez `10-advanced` comme une référence organisée par sujet. Cette section
 - **Plateformes :** variables selon le sujet, toujours dans un labo possédé, autorisé et isolé.
 - **Résultat visé :** trouver et évaluer le contenu avancé sans confondre la couverture de l'inventaire avec des cours terminés.
 - **Source du statut :** le champ `status` de l'entrée choisie dans [`content/curriculum.json`](../content/curriculum.json) fait foi ; une entrée `Draft` se trouve hors du cursus prêt.
-
-## Commencer
-
-Si vous n'avez pas encore vérifié de compilateur, suivez [Bien démarrer](start-here.md). Notez ensuite le parcours choisi et la prochaine unité prête que vous allez terminer.

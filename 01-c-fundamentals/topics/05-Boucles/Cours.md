@@ -1,6 +1,6 @@
 # Module 05 - Boucles (Patterns Avancés)
 
-> **Note :** Les fondamentaux des boucles (for, while, do-while, break, continue) sont couverts dans le **[Module 04 - Control Flow](../04_conditionals/cours.md)**.
+> **Note :** Les fondamentaux des boucles (for, while, do-while, break, continue) sont couverts dans le **[Module 04 - Control Flow](../04-Conditions/Cours.md)**.
 >
 > Ce module contient uniquement des patterns avancés complémentaires.
 
@@ -76,8 +76,8 @@ for (int i = 0; i < 1000; i += 4) {
 
 ## Exercices
 
-Voir [exercice.md](exercice.md) ou retourner au **[Module 04](../04_conditionals/)** pour les exercices fondamentaux.
+Voir [exercice.md](exercice.md) ou retourner au **[Module 04](../04-Conditions/exercice.md)** pour les exercices fondamentaux.
 
 ---
 
-**Module suivant →** [06 - Fonctions](../06_functions/)
+**Module suivant →** [06 - Fonctions](../06-Fonctions/Cours.md)

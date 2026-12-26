@@ -661,4 +661,4 @@ Voir [example.c](example.c)
 
 ---
 
-**Module suivant** : [04 - Control Flow](../04_control_flow/)
+**Module suivant** : [04 - Control Flow](../04-Conditions/Cours.md)

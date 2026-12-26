@@ -478,7 +478,7 @@ Implémente un switch qui gère 5 commandes différentes.
 
 ## Prochaine étape
 
-**Module suivant →** [06 - Fonctions](../06_functions/)
+**Module suivant →** [05 - Boucles (approfondissement facultatif)](../05-Boucles/Cours.md) · [Passer aux fonctions](../06-Fonctions/Cours.md)
 
 ---
 

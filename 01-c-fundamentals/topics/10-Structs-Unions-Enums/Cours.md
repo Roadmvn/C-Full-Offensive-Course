@@ -728,7 +728,7 @@ Voir [exercice.md](exercice.md) pour les exercices pratiques.
 
 ## 13. Prochaine étape
 
-Le module suivant abordera les **unions et énumérations** :
+Le module suivant abordera les **[unions et énumérations](../11-Unions-Enums/Cours.md)** :
 - Union : plusieurs types partageant la même mémoire
 - Enum : constantes nommées
 - Applications : parsers de protocoles, type punning
